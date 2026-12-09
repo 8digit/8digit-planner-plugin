@@ -14,6 +14,10 @@ Plugin for [8digit Planner](https://planner.8digitcreative.com) in Claude, Claud
   Each skill says its version. The connector also serves these guides itself with its `get_guide` tool, always current: when the two differ, the guide wins.
 - **Manifests** (`.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, `.cursor-plugin/plugin.json`, `plugin.json`): name, version, description and license only.
 
+## What the server's tools can do
+
+Only when you ask, the server's tools can: create, edit and delete posts and Library folders; upload media; share a post for review; approve a post or withdraw an approval; publish a post to the brand's connected social accounts, now or at its scheduled time; mark a post as published; save, publish or unpublish a brand's link in bio page; and set up, pause or resume an Auto DM, which sends an Instagram direct message to people who comment a keyword. They cannot take payments, change who has access or delete accounts.
+
 ## What it sends and where
 
 The assistant sends tool requests over HTTPS only to `planner.8digitcreative.com`: workspace, brand and post identifiers, titles, captions, dates, folder names and the files you choose to upload. Sign-in happens in your browser on the Planner site with Google or email; the plugin never handles passwords, tokens or API keys. The server runs each request with your current Planner permissions, only in the workspaces and brands you selected when connecting. Private files and Guest access are never available to apps.

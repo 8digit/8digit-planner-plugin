@@ -51,7 +51,7 @@ Or add only the connection: in Cursor's settings, add a custom MCP server with t
 | `.agents/plugins/marketplace.json` | Codex marketplace |
 | `.cursor-plugin/marketplace.json` | Cursor and Grok Bot marketplace |
 
-The plugin contains configuration and instructions only. It installs and runs no local code; every request goes over HTTPS to `planner.8digitcreative.com` with your own sign-in and permissions. See the [plugin README](plugins/8digit-planner/README.md) for exactly what it sends.
+The plugin contains configuration and instructions only. It installs and runs no local code; every request goes over HTTPS to `planner.8digitcreative.com` with your own sign-in and permissions. When you ask, the server's tools can create, edit and delete posts and Library folders, approve posts, publish them to your connected social accounts, publish a link in bio page and send Instagram direct messages through an Auto DM; they cannot take payments, change who has access or delete accounts. See the [plugin README](plugins/8digit-planner/README.md) for exactly what it sends and what its tools can do.
 
 ## License
 
