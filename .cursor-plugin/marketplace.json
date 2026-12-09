@@ -1,0 +1,18 @@
+{
+  "name": "8digit",
+  "owner": {
+    "name": "8digit Creative LLC",
+    "url": "https://planner.8digitcreative.com"
+  },
+  "metadata": {
+    "description": "Official plugins from 8digit Creative LLC.",
+    "version": "3.5.0"
+  },
+  "plugins": [
+    {
+      "name": "8digit-planner",
+      "source": "./plugins/8digit-planner",
+      "description": "Plan posts, get client approval and publish from your AI assistant."
+    }
+  ]
+}
