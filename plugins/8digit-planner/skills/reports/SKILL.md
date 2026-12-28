@@ -5,7 +5,7 @@ description: Write a report of a brand's social results for a period from 8digit
 
 # Reports: a brand's figures
 
-> 8digit Planner plugin, version 3.6.2.
+> 8digit Planner plugin, version 3.6.0. When the connector offers `get_guide`, call it with `topic: "reports"` first and follow what it returns: the guide is newer than this file and wins over it.
 
 Use this when the user asks for a report, a recap or an analysis of a brand's results over a period. It is part of Business and Agency. You build it from Planner's figures with `get_performance`; Planner does not send it anywhere.
 

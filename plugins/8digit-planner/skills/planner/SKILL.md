@@ -5,9 +5,14 @@ description: Plan, organize, create, edit, explicitly approve and publish social
 
 # 8digit Creative Content Planner
 
-> 8digit Planner plugin, version 3.6.2.
+> 8digit Planner plugin, version 3.6.0. When the connector offers `get_guide`, call it with `topic: "planner"` first and follow what it returns: the guide is newer than this file and wins over it.
 
 Use the connected `8digit-planner` MCP. Tool prefixes vary by host; discover the actual tool names. If it is not connected, point to https://planner.8digitcreative.com/connect-ai (or AI assistants in Planner's account menu): the user signs in with Google or email and chooses workspaces and brands. Never request access to the private application repository or ask the user to paste passwords, tokens or API keys into a conversation.
+
+## Guides and plugin version
+
+- The connector's `get_guide` tool serves this guide (`topic: "planner"`) and one for each feature: `captions` (adapt a main caption to each network), `smartlinks` (the brand's link in bio page), `auto_dm` (automatic DMs from a post's comments, a Story reply or a DM keyword) and `reports` (a figures report). Read the feature's guide before using its tools. A guide is newer than any installed skill and wins over it.
+- The current 8digit Planner plugin is version 3.6.0: https://github.com/8digit/8digit-planner-plugin. If the skill installed in this app says a lower version, or none, tell the user once that a newer plugin is available and give them that link; the person installs or updates it. Never download or install skills or plugins yourself.
 
 ## Scope and decisions
 
@@ -36,13 +41,13 @@ Use the connected `8digit-planner` MCP. Tool prefixes vary by host; discover the
 
 **Article:** where the workspace has articles, a post with `format: "Article"` takes `article` instead of `caption` and `assetIds`: `title`, `markdown` and, optionally, `coverAssetId`. `title` outside `article` stays the post's name in Planner. The Markdown takes paragraphs, `##` headings, `###` subheadings, bold, italic, strikethrough, http(s) links, `-` and `1.` lists, `>` quotes, `---` and images from Library, each on its own line as `![caption](asset:ID)`. Never use tables, code, HTML, nested lists, other headings or images from elsewhere: they are refused with their line. X takes 100 characters in the title, 25,000 in the text and 5 images in it, and only from accounts with X Premium. Threads takes an article without a cover or images, with 500 characters in the title, 10,000 in the text and 5 links: the title goes as the post's text and the article attached to it, where Threads keeps bold, italic and strikethrough and shows headings, lists, quotes and links as plain text; `threads` in `get_post` counts its text. To change it, read it and send the whole `article`; any change needs a new approval. It publishes automatically on X and on Threads, and counts as one post. Only an empty post can become an Article, and an Article with content stays one.
 
-**Captions for each network:** where the workspace has captions for each network, `captions` in `create_post` and `update_post` gives a network its own text in place of the caption; leave a network out to keep what it has. To adapt a main caption to each network, follow the `captions` skill first. You write the versions; nothing is spent from the plan's captions.
+**Captions for each network:** where the workspace has captions for each network, `captions` in `create_post` and `update_post` gives a network its own text in place of the caption; leave a network out to keep what it has. To adapt a main caption to each network, read `get_guide` with `topic: "captions"` first: it carries Planner's current rules for each network. You write the versions; nothing is spent from the plan's captions.
 
-**Offer Auto DM:** when you create a post that goes to Instagram in a workspace whose `features` in `get_capabilities` (`workspaces[].features`) include `comment_dm`, offer once to automate it (for example: “Do you want whoever comments GUIDE to get the link by DM, and to ask for their email?”). Do it only if the user says yes, following the `auto-dm` skill. Never offer it where the feature is missing.
+**Offer Auto DM:** when you create a post that goes to Instagram in a workspace whose `features` in `get_capabilities` (`workspaces[].features`) include `comment_dm`, offer once to automate it (for example: “Do you want whoever comments GUIDE to get the link by DM, and to ask for their email?”). Do it only if the user says yes, following `get_guide` with `topic: "auto_dm"`. Never offer it where the feature is missing.
 
-**SmartLink (link in bio):** `get_smartlink`, `save_smartlink`, `publish_smartlink` and `unpublish_smartlink` build and maintain a brand's public page. Follow the `smartlinks` skill first.
+**SmartLink (link in bio):** `get_smartlink`, `save_smartlink`, `publish_smartlink` and `unpublish_smartlink` build and maintain a brand's public page. Read `get_guide` with `topic: "smartlinks"` and the workspace first.
 
-**Reports:** for a figures report of a brand, follow the `reports` skill; it is part of Business and Agency.
+**Reports:** for a figures report of a brand, read `get_guide` with `topic: "reports"` and the workspace; it is part of Business and Agency.
 
 **X caption:** where the workspace has X, an unpublished post carries `x: {characters, limit}`: how X counts the text that would go out and its limit. Past the limit, propose a shorter caption or write an `xCaption` with `create_post` or `update_post` before publishing to X; it is part of the version, so changing it needs a new approval, and an empty one clears it.
 
