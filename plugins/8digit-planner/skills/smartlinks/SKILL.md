@@ -5,7 +5,7 @@ description: Build, edit, publish and unpublish a brand's SmartLink, its link in
 
 # SmartLink: the brand's link in bio
 
-> 8digit Planner plugin, version 3.6.0. When the connector offers `get_guide`, call it with `topic: "smartlinks"` first and follow what it returns: the guide is newer than this file and wins over it.
+> 8digit Planner plugin, version 3.6.1.
 
 A SmartLink is one public page per brand (its link in bio), at the address `get_smartlink` returns in `publicUrl`. Everything on it is public once published. Tools: `get_smartlink`, `save_smartlink`, `publish_smartlink`, `unpublish_smartlink`.
 

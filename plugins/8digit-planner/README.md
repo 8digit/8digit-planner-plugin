@@ -11,7 +11,7 @@ Plugin for [8digit Planner](https://planner.8digitcreative.com) in Claude, Claud
   - `smartlinks`: build, edit, publish and unpublish a brand's SmartLink, its link in bio page.
   - `auto-dm`: set up an Auto DM on a post, where the workspace has it: who comments a keyword gets the link by DM.
   - `reports`: a report of a brand's figures (Business and Agency).
-  Each skill says its version. The connector also serves these guides itself with its `get_guide` tool, always current: when the two differ, the guide wins.
+  Each skill says its version.
 - **Manifests** (`.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, `.cursor-plugin/plugin.json`, `plugin.json`): name, version, description and license only.
 
 ## What the server's tools can do
