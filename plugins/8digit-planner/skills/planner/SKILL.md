@@ -5,7 +5,7 @@ description: Plan, organize, create, edit, explicitly approve and publish social
 
 # 8digit Creative Content Planner
 
-> 8digit Planner plugin, version 3.6.1.
+> 8digit Planner plugin, version 3.6.2.
 
 Use the connected `8digit-planner` MCP. Tool prefixes vary by host; discover the actual tool names. If it is not connected, point to https://planner.8digitcreative.com/connect-ai (or AI assistants in Planner's account menu): the user signs in with Google or email and chooses workspaces and brands. Never request access to the private application repository or ask the user to paste passwords, tokens or API keys into a conversation.
 

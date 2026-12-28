@@ -5,7 +5,7 @@ description: Set up, edit, pause, resume or delete an Auto DM in 8digit Planner:
 
 # Auto DM: automatic DMs from a post's comments, a Story reply or a DM keyword
 
-> 8digit Planner plugin, version 3.6.1.
+> 8digit Planner plugin, version 3.6.2.
 
 An automation belongs to one post of the brand's Instagram account (or a Facebook Page, where the workspace has it). When someone comments with one of its keywords, Planner replies to the comment if asked and sends that person a DM with a button; tapping it delivers the content link. It answers real people on the brand's behalf. Tools: `list_auto_dms`, `save_auto_dm`, `set_auto_dm_status`.
 

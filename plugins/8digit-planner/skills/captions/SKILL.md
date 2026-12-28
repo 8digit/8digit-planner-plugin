@@ -5,7 +5,7 @@ description: Adapt one main caption to each social network a post goes to (Insta
 
 # Adapt a caption to each network
 
-> 8digit Planner plugin, version 3.6.1.
+> 8digit Planner plugin, version 3.6.2.
 
 Use this when the user asks to adapt, rewrite or tailor one main caption for the networks a post goes to. You write every version yourself, in the conversation: nothing here calls Planner's own Adapt and nothing is spent from the plan's captions.
 
